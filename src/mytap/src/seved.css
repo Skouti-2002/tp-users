@@ -1,0 +1,37 @@
+
+.cartsevd{ 
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+
+}
+.cartsevd img{
+    width:220px ;
+    height:250px;
+    margin-bottom: 10px;
+}
+
+.one{
+    width: 250px;
+    height: 370px;
+    background-color: rgb(183, 179, 179);
+    border-radius: 10px;
+    padding: 10px 0 0 20px;
+}
+.one button{
+    width: 80px;
+    height: 30px;
+    margin: 25px 0 0 70px ;
+    border:none;
+    border-radius: 10px;
+    cursor:pointer;
+}
+.one p{
+    height: 40px;
+}
+.one button:hover{
+    box-shadow: rgb(119, 118, 118) 0  0  5px ;      
+}
+ 

@@ -1,0 +1,13 @@
+ 
+.next{width: 40px;
+    height: 40px;
+    transform: translate(550px,1000px);
+    cursor:pointer;
+    display: flex;
+     gap: 80px;
+} 
+.next img:hover{
+    background-color: rgb(132, 131, 131);
+    border-radius: 5px;
+    width: 40px;
+}

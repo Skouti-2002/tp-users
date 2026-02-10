@@ -1,0 +1,232 @@
+
+.imapp{
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+.imapp::before{
+    content: "";               
+    position: fixed;             
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    background-image: url("avengers.webp");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    opacity: 0.07;                
+    z-index: -1;                 
+}
+
+.banner{
+    width: 98%;
+    background-color: rgb(36, 33, 33)  ;
+    display: flex;
+    gap: 20px;
+    border-radius: 3px;
+    padding: 5px 15px;
+    justify-content: end;
+    margin-top: -4px;
+    margin-left: -1.55px;
+     
+     
+}
+.img{
+    width: 55px;
+    height: 55px;
+}
+.cart1{
+    position: absolute;
+    top: 110px;
+    left:10px;
+    background-color: rgb(15, 88, 110);
+    width: 40%;
+    height:70%;
+    text-align: center;
+    border-radius: 9px;
+}
+.cart2{
+    
+    width: 500px;
+    height:65%;
+    background-color: rgb(15, 88, 110); 
+    margin: 20px 0 0 0;
+    overflow: auto;
+}
+
+.cart2::-webkit-scrollbar{
+    display: none;
+}
+ 
+.button{
+  font-size: 40px;
+  cursor: pointer;
+  position: absolute;
+  top: -20px;
+  left: 515px;
+  
+  
+   
+}
+.select{
+    position:absolute;
+    top: 20vh;
+    right: 40%;
+    display: flex;
+    gap: 20px;
+    height: 35px;
+    
+}
+.plantltem{
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 60px; 
+    height: 60vh;
+}
+.loading{
+    display: flex;
+    margin: 100px 0 0 0 ;
+    font-size: 90px;
+    color: rgb(129, 28, 28);
+    animation: slideText 1.5s   infinite;
+}
+.loading span{
+    animation: slideText 1.5s   infinite;
+}
+.loading span:nth-child(1) { animation-delay: 0.2s; }
+.loading span:nth-child(2) { animation-delay: 0.4s; }
+.loading span:nth-child(3) { animation-delay: 0.8s; }
+
+@keyframes slideText {
+    0% {opacity: 1;}
+    50% {opacity: 0;}
+    100% {opacity: 1;}
+} 
+.plantltem img {
+
+    width: 170px;
+    height: 180px;
+    
+}
+.plantltem img:hover{
+    cursor:pointer;
+ 
+}
+
+.open {
+    position: absolute;
+    top: 17px;
+    left: 10px;
+    border: none;
+    border-radius: 10px;
+    font-size: 40px;
+    cursor: pointer;
+
+}
+ 
+
+.oneplan,.plantltem img{
+     background-color:rgb(92, 99, 98);
+     padding: 3px 3px;
+     border-radius: 5px;
+     color: white;
+     
+}
+.oneplan{
+    height: 315px;
+    width: 200px;
+}
+/* .reveal {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 0.7s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(60px);
+} */
+.btnlike{
+    width: 200px;
+    display: flex;
+    justify-content: start;
+    gap:110px;
+    margin: 0px 0 0 0;
+}
+.btnlike button{
+    border: none;
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: rgb(8, 58, 8);
+    cursor:pointer;
+}
+.btnlike button:hover{
+    background-color: rgb(43, 138, 43);
+}
+.btnlike p{
+    margin:8px;
+}
+#like{
+    width: 20px;
+    height: 20px;
+}
+.starPR{
+    display:flex;
+    justify-content:space-between;
+}
+#search{
+    position: absolute;
+    top: 10%;
+    left: 30%;
+    width: 400px;
+    height: 30px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+#vide{
+    height: 30px;
+    border-radius: 9px;
+    font-size: 20px;
+    background-color: rgb(73, 117, 74);
+    margin-left: 80px;
+     
+}
+.mode{
+    position: absolute;
+    top: 60px;
+    left: 110px;
+}
+.select button{
+    border: none;
+    padding: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: green;
+    margin-top: -4px;
+}
+.select button:hover{
+    background-color: rgb(86, 162, 10);
+    transform:translateX(1px)
+}
+.select select{
+    border-radius: 8px;
+    cursor: pointer;
+}
+.searbtn button{
+  transform:translate(830px,-37px);
+  height: 30px;
+  border: none;
+  border-radius: 9px;
+  background-color: rgb(195, 202, 195);
+  cursor:pointer;
+} 
+.searbtn button:hover{
+    background-color:rgb(88, 159, 134);
+}
+ 
